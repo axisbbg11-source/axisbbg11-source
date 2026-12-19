@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" height="130" fill="none">
+  <defs>
+    <linearGradient id="wave-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#D4D4D8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="wave-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070709" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#18181B" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#070709" stop-opacity="0.92"/>
+    </linearGradient>
+    <clipPath id="wf"><rect x="0" y="0" width="1200" height="130" rx="12"/></clipPath>
+  </defs>
+
+  <style>
+    .footer-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      fill: #A1A1AA;
+      letter-spacing: 0.4px;
+    }
+    .w1 { animation: waveShift1 9s ease-in-out infinite; }
+    .w2 { animation: waveShift2 12s ease-in-out infinite; }
+    .sf1 { animation: f1 5.2s linear infinite; }
+    .sf2 { animation: f2 6.8s linear infinite; }
+    @keyframes waveShift1 { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-40px); } }
+    @keyframes waveShift2 { 0%, 100% { transform: translateX(-30px); } 50% { transform: translateX(15px); } }
+    @keyframes f1 { 0% { transform: translate(0, -10px); opacity: 0; } 20% { opacity: 0.75; } 80% { opacity: 0.75; } 100% { transform: translate(16px, 140px); opacity: 0; } }
+    @keyframes f2 { 0% { transform: translate(0, -10px); opacity: 0; } 20% { opacity: 0.55; } 80% { opacity: 0.55; } 100% { transform: translate(-14px, 140px); opacity: 0; } }
+  </style>
+
+  <g clip-path="url(#wf)">
+    <!-- Monochrome Snowfall -->
+    <circle cx="95" cy="0" r="1.4" fill="#FAFAFA" class="sf1"/>
+    <circle cx="240" cy="0" r="1.1" fill="#D4D4D8" class="sf2" style="animation-delay: -2.1s"/>
+    <circle cx="410" cy="0" r="1.5" fill="#FAFAFA" class="sf1" style="animation-delay: -3.8s"/>
+    <circle cx="585" cy="0" r="1.2" fill="#A1A1AA" class="sf2" style="animation-delay: -1.3s"/>
+    <circle cx="760" cy="0" r="1.5" fill="#FAFAFA" class="sf1" style="animation-delay: -4.2s"/>
+    <circle cx="940" cy="0" r="1.1" fill="#E4E4E7" class="sf2" style="animation-delay: -0.6s"/>
+    <circle cx="1110" cy="0" r="1.4" fill="#FAFAFA" class="sf1" style="animation-delay: -2.7s"/>
+
+    <path class="w1" d="M-60,64 C180,22 380,104 620,60 C860,16 1040,96 1280,54 L1280,130 L-60,130 Z" fill="url(#wave-1)"/>
+    <path class="w2" d="M-60,82 C200,118 420,44 660,78 C900,112 1080,48 1280,82 L1280,130 L-60,130 Z" fill="url(#wave-2)"/>
+    <text x="600" y="106" text-anchor="middle" class="footer-text">
+      Shipping daily · Open to AI systems, tooling &amp; engineering collaborations
+    </text>
+  </g>
+</svg>
