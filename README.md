@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-3d-particle.gif" alt="Bibek Borgohain — 3D Particle AI Builder" width="100%" />
+  <img src="./assets/hero-pixel-snow.gif" alt="Bibek Borgohain — Pixel-Grid AI Systems" width="100%" />
 </div>
 
 <p align="center">
