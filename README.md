@@ -63,7 +63,7 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=axisbbg11-source&bg_color=070709&color=A1A1AA&line=FAFAFA&point=FFFFFF&area=true&area_color=27272A&custom_title=Contribution%20Graph&hide_border=false&border_color=27272A" alt="Contribution Graph" />
+  <img width="100%" src="./assets/contribution-trend.svg" alt="Contribution Activity Trend" />
 </div>
 
 <br/>
