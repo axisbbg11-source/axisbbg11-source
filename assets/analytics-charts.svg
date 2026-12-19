@@ -1,135 +1,71 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230" width="100%" height="230" fill="none">
   <defs>
+    
+    <pattern id="px-grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="11" height="11" rx="2" fill="#0D0F13"/>
+    </pattern>
+    <pattern id="px-grid-hi" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="11" height="11" rx="2" fill="#14161C"/>
+    </pattern>
+
     <clipPath id="ac"><rect x="1" y="1" width="1098" height="228" rx="12"/></clipPath>
   </defs>
   <style>
-    .idx { font-family: ui-monospace,SFMono-Regular,Consolas,monospace; font-size: 10.5px; fill: #52525B; letter-spacing: 0.8px; }
+    .idx { font-family: ui-monospace,SFMono-Regular,Consolas,monospace; font-size: 10.5px; fill: #71717A; letter-spacing: 0.8px; }
     .hd { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 15px; font-weight: 700; fill: #FAFAFA; }
     .lbl { font-family: ui-monospace,SFMono-Regular,Consolas,monospace; font-size: 10.5px; fill: #71717A; }
     .val { font-family: ui-monospace,SFMono-Regular,Consolas,monospace; font-size: 11px; fill: #D4D4D8; }
-    .sf1 { animation: f1 5.4s linear infinite; }
-    .sf2 { animation: f2 6.8s linear infinite; }
-    @keyframes f1 { 0% { transform: translate(0, -10px); opacity: 0; } 15% { opacity: 0.7; } 85% { opacity: 0.7; } 100% { transform: translate(12px, 240px); opacity: 0; } }
-    @keyframes f2 { 0% { transform: translate(0, -10px); opacity: 0; } 15% { opacity: 0.5; } 85% { opacity: 0.5; } 100% { transform: translate(-10px, 240px); opacity: 0; } }
+    
+    .sf1 { animation: f1 5.2s linear infinite; }
+    .sf2 { animation: f2 6.6s linear infinite; }
+    @keyframes f1 { 0% { transform: translate(0, -14px); opacity: 0; } 12% { opacity: 0.9; } 88% { opacity: 0.9; } 100% { transform: translate(0, 260px); opacity: 0; } }
+    @keyframes f2 { 0% { transform: translate(0, -14px); opacity: 0; } 12% { opacity: 0.65; } 88% { opacity: 0.65; } 100% { transform: translate(0, 260px); opacity: 0; } }
+
   </style>
-
   <g clip-path="url(#ac)">
-    <rect x="1" y="1" width="1098" height="228" rx="12" fill="#070709"/>
+    <rect x="1" y="1" width="1098" height="228" rx="12" fill="#050507"/>
+    <rect x="14" y="10" width="1072" height="208" fill="url(#px-grid)"/>
+    <rect x="56" y="0" width="9" height="9" rx="2" fill="#FFFFFF" class="sf1" style="animation-delay: -0.2s"/>
+    <rect x="182" y="0" width="9" height="9" rx="2" fill="#D4D4D8" class="sf2" style="animation-delay: -2.0s"/>
+    <rect x="336" y="0" width="9" height="9" rx="2" fill="#FFFFFF" class="sf1" style="animation-delay: -3.4s"/>
+    <rect x="476" y="0" width="9" height="9" rx="2" fill="#D4D4D8" class="sf2" style="animation-delay: -1.0s"/>
+    <rect x="630" y="0" width="9" height="9" rx="2" fill="#FFFFFF" class="sf1" style="animation-delay: -4.1s"/>
+    <rect x="798" y="0" width="9" height="9" rx="2" fill="#D4D4D8" class="sf2" style="animation-delay: -2.6s"/>
+    <rect x="952" y="0" width="9" height="9" rx="2" fill="#FFFFFF" class="sf1" style="animation-delay: -0.8s"/>
+    <rect x="1050" y="0" width="9" height="9" rx="2" fill="#D4D4D8" class="sf2" style="animation-delay: -3.0s"/>
+    <line x1="550" y1="22" x2="550" y2="208" stroke="#27272A" stroke-width="1"/>
 
-    <!-- Monochrome Snowfall -->
-    <circle cx="72" cy="0" r="1.3" fill="#FAFAFA" class="sf1"/>
-    <circle cx="195" cy="0" r="1.0" fill="#D4D4D8" class="sf2" style="animation-delay: -2.0s"/>
-    <circle cx="330" cy="0" r="1.4" fill="#FAFAFA" class="sf1" style="animation-delay: -3.5s"/>
-    <circle cx="480" cy="0" r="1.1" fill="#A1A1AA" class="sf2" style="animation-delay: -1.1s"/>
-    <circle cx="640" cy="0" r="1.4" fill="#FAFAFA" class="sf1" style="animation-delay: -4.4s"/>
-    <circle cx="810" cy="0" r="1.1" fill="#E4E4E7" class="sf2" style="animation-delay: -2.7s"/>
-    <circle cx="980" cy="0" r="1.3" fill="#FAFAFA" class="sf1" style="animation-delay: -0.8s"/>
-
-    <!-- Center Divider -->
-    <line x1="550" y1="22" x2="550" y2="208" stroke="#18181B" stroke-width="1"/>
-
-    <!-- LEFT: BAR GRAPH -->
     <g transform="translate(36, 26)">
       <text x="0" y="12" class="idx">01 // BUILD CADENCE</text>
       <text x="0" y="34" class="hd">Weekly Output &amp; Commits</text>
-
-      <!-- Horizontal Gridlines -->
-      <line x1="0" y1="74" x2="470" y2="74" stroke="#18181B" stroke-width="1" stroke-dasharray="3 3"/>
-      <line x1="0" y1="108" x2="470" y2="108" stroke="#18181B" stroke-width="1" stroke-dasharray="3 3"/>
-      <line x1="0" y1="142" x2="470" y2="142" stroke="#27272A" stroke-width="1"/>
-
-      <!-- 7 Animated Bars -->
-      <!-- MON -->
-      <rect x="18" y="96" width="32" height="46" rx="4" fill="#3F3F46">
-        <animate attributeName="height" values="36;48;36" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="106;94;106" dur="4s" repeatCount="indefinite"/>
-      </rect>
-      <text x="34" y="162" text-anchor="middle" class="lbl">MON</text>
-
-      <!-- TUE -->
-      <rect x="84" y="76" width="32" height="66" rx="4" fill="#71717A">
-        <animate attributeName="height" values="56;68;56" dur="4.2s" begin="0.3s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="86;74;86" dur="4.2s" begin="0.3s" repeatCount="indefinite"/>
-      </rect>
-      <text x="100" y="162" text-anchor="middle" class="lbl">TUE</text>
-
-      <!-- WED -->
-      <rect x="150" y="64" width="32" height="78" rx="4" fill="#D4D4D8">
-        <animate attributeName="height" values="68;80;68" dur="3.8s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="74;62;74" dur="3.8s" begin="0.6s" repeatCount="indefinite"/>
-      </rect>
-      <text x="166" y="162" text-anchor="middle" class="lbl">WED</text>
-
-      <!-- THU -->
-      <rect x="216" y="84" width="32" height="58" rx="4" fill="#A1A1AA">
-        <animate attributeName="height" values="50;62;50" dur="4.4s" begin="0.9s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="92;80;92" dur="4.4s" begin="0.9s" repeatCount="indefinite"/>
-      </rect>
-      <text x="232" y="162" text-anchor="middle" class="lbl">THU</text>
-
-      <!-- FRI -->
-      <rect x="282" y="54" width="32" height="88" rx="4" fill="#FAFAFA">
-        <animate attributeName="height" values="78;90;78" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="64;52;64" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
-      </rect>
-      <text x="298" y="162" text-anchor="middle" class="lbl">FRI</text>
-
-      <!-- SAT -->
-      <rect x="348" y="70" width="32" height="72" rx="4" fill="#D4D4D8">
-        <animate attributeName="height" values="62;74;62" dur="4.1s" begin="1.5s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="80;68;80" dur="4.1s" begin="1.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="364" y="162" text-anchor="middle" class="lbl">SAT</text>
-
-      <!-- SUN -->
-      <rect x="414" y="60" width="32" height="82" rx="4" fill="#FAFAFA">
-        <animate attributeName="height" values="72;84;72" dur="3.9s" begin="1.8s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="70;58;70" dur="3.9s" begin="1.8s" repeatCount="indefinite"/>
-      </rect>
-      <text x="430" y="162" text-anchor="middle" class="lbl">SUN</text>
+      <rect x="26" y="132" width="24" height="11" rx="2" fill="#52525B"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.00s" repeatCount="indefinite"/></rect><rect x="26" y="118" width="24" height="11" rx="2" fill="#52525B"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.12s" repeatCount="indefinite"/></rect><rect x="26" y="104" width="24" height="11" rx="2" fill="#52525B"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.24s" repeatCount="indefinite"/></rect><text x="38" y="160" text-anchor="middle" class="lbl">MON</text><rect x="92" y="132" width="24" height="11" rx="2" fill="#71717A"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.25s" repeatCount="indefinite"/></rect><rect x="92" y="118" width="24" height="11" rx="2" fill="#71717A"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.37s" repeatCount="indefinite"/></rect><rect x="92" y="104" width="24" height="11" rx="2" fill="#71717A"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.49s" repeatCount="indefinite"/></rect><rect x="92" y="90" width="24" height="11" rx="2" fill="#71717A"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.61s" repeatCount="indefinite"/></rect><rect x="92" y="76" width="24" height="11" rx="2" fill="#71717A"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.73s" repeatCount="indefinite"/></rect><text x="104" y="160" text-anchor="middle" class="lbl">TUE</text><rect x="158" y="132" width="24" height="11" rx="2" fill="#D4D4D8"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.50s" repeatCount="indefinite"/></rect><rect x="158" y="118" width="24" height="11" rx="2" fill="#D4D4D8"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.62s" repeatCount="indefinite"/></rect><rect x="158" y="104" width="24" height="11" rx="2" fill="#D4D4D8"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.74s" repeatCount="indefinite"/></rect><rect x="158" y="90" width="24" height="11" rx="2" fill="#D4D4D8"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.86s" repeatCount="indefinite"/></rect><rect x="158" y="76" width="24" height="11" rx="2" fill="#D4D4D8"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.98s" repeatCount="indefinite"/></rect><rect x="158" y="62" width="24" height="11" rx="2" fill="#D4D4D8"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.10s" repeatCount="indefinite"/></rect><text x="170" y="160" text-anchor="middle" class="lbl">WED</text><rect x="224" y="132" width="24" height="11" rx="2" fill="#A1A1AA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.75s" repeatCount="indefinite"/></rect><rect x="224" y="118" width="24" height="11" rx="2" fill="#A1A1AA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.87s" repeatCount="indefinite"/></rect><rect x="224" y="104" width="24" height="11" rx="2" fill="#A1A1AA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="0.99s" repeatCount="indefinite"/></rect><rect x="224" y="90" width="24" height="11" rx="2" fill="#A1A1AA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.11s" repeatCount="indefinite"/></rect><text x="236" y="160" text-anchor="middle" class="lbl">THU</text><rect x="290" y="132" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.00s" repeatCount="indefinite"/></rect><rect x="290" y="118" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.12s" repeatCount="indefinite"/></rect><rect x="290" y="104" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.24s" repeatCount="indefinite"/></rect><rect x="290" y="90" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.36s" repeatCount="indefinite"/></rect><rect x="290" y="76" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.48s" repeatCount="indefinite"/></rect><rect x="290" y="62" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.60s" repeatCount="indefinite"/></rect><rect x="290" y="48" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.72s" repeatCount="indefinite"/></rect><text x="302" y="160" text-anchor="middle" class="lbl">FRI</text><rect x="356" y="132" width="24" height="11" rx="2" fill="#D4D4D8"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.25s" repeatCount="indefinite"/></rect><rect x="356" y="118" width="24" height="11" rx="2" fill="#D4D4D8"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.37s" repeatCount="indefinite"/></rect><rect x="356" y="104" width="24" height="11" rx="2" fill="#D4D4D8"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.49s" repeatCount="indefinite"/></rect><rect x="356" y="90" width="24" height="11" rx="2" fill="#D4D4D8"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.61s" repeatCount="indefinite"/></rect><rect x="356" y="76" width="24" height="11" rx="2" fill="#D4D4D8"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.73s" repeatCount="indefinite"/></rect><text x="368" y="160" text-anchor="middle" class="lbl">SAT</text><rect x="422" y="132" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.50s" repeatCount="indefinite"/></rect><rect x="422" y="118" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.62s" repeatCount="indefinite"/></rect><rect x="422" y="104" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.74s" repeatCount="indefinite"/></rect><rect x="422" y="90" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.86s" repeatCount="indefinite"/></rect><rect x="422" y="76" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="1.98s" repeatCount="indefinite"/></rect><rect x="422" y="62" width="24" height="11" rx="2" fill="#FAFAFA"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" begin="2.10s" repeatCount="indefinite"/></rect><text x="434" y="160" text-anchor="middle" class="lbl">SUN</text>
     </g>
 
-    <!-- RIGHT: PIE / DONUT CHART -->
     <g transform="translate(588, 26)">
       <text x="0" y="12" class="idx">02 // STACK BREAKDOWN</text>
       <text x="0" y="34" class="hd">Core Focus Distribution</text>
-
-      <!-- Animated Donut Chart (r=52, circumference ~ 326.7) -->
       <g transform="translate(96, 118)">
-        <!-- Outer subtle rotating tick ring -->
-        <circle cx="0" cy="0" r="64" stroke="#27272A" stroke-width="1" stroke-dasharray="3 5">
+        <circle cx="0" cy="0" r="64" stroke="#27272A" stroke-width="2" stroke-dasharray="6 4">
           <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
         </circle>
-        <!-- Track -->
         <circle cx="0" cy="0" r="50" stroke="#18181B" stroke-width="14"/>
-        <!-- Segment 1: Python & AI (48% -> 150.7 of 314) -->
         <circle cx="0" cy="0" r="50" stroke="#FAFAFA" stroke-width="14" stroke-dasharray="150.7 314" stroke-dashoffset="0" transform="rotate(-90)"/>
-        <!-- Segment 2: C / C++ (26% -> 81.6 of 314) -->
         <circle cx="0" cy="0" r="50" stroke="#A1A1AA" stroke-width="14" stroke-dasharray="81.6 314" stroke-dashoffset="-150.7" transform="rotate(-90)"/>
-        <!-- Segment 3: CV / ML (16% -> 50.2 of 314) -->
         <circle cx="0" cy="0" r="50" stroke="#52525B" stroke-width="14" stroke-dasharray="50.2 314" stroke-dashoffset="-232.3" transform="rotate(-90)"/>
-        <!-- Segment 4: Automation & Linux (10% -> 31.4 of 314) -->
         <circle cx="0" cy="0" r="50" stroke="#27272A" stroke-width="14" stroke-dasharray="31.4 314" stroke-dashoffset="-282.5" transform="rotate(-90)"/>
-
-        <!-- Center Label -->
         <text x="0" y="-2" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="700" fill="#FAFAFA">100%</text>
         <text x="0" y="14" text-anchor="middle" class="lbl">SHIPPED</text>
       </g>
-
-      <!-- Legend -->
       <g transform="translate(205, 76)">
         <rect x="0" y="0" width="10" height="10" rx="2" fill="#FAFAFA"/>
         <text x="18" y="9" class="val">Python &amp; AI Agents</text>
         <text x="230" y="9" text-anchor="end" class="lbl">48%</text>
-
         <rect x="0" y="26" width="10" height="10" rx="2" fill="#A1A1AA"/>
         <text x="18" y="35" class="val">C / C++ Systems</text>
         <text x="230" y="35" text-anchor="end" class="lbl">26%</text>
-
         <rect x="0" y="52" width="10" height="10" rx="2" fill="#52525B"/>
         <text x="18" y="61" class="val">Computer Vision &amp; ML</text>
         <text x="230" y="61" text-anchor="end" class="lbl">16%</text>
-
         <rect x="0" y="78" width="10" height="10" rx="2" fill="#27272A" stroke="#52525B" stroke-width="0.8"/>
         <text x="18" y="87" class="val">Automation &amp; Linux</text>
         <text x="230" y="87" text-anchor="end" class="lbl">10%</text>
