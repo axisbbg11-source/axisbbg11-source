@@ -43,7 +43,7 @@
 ### Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,tensorflow,opencv,dart,js,git,vscode,linux&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,tensorflow,opencv,git,vscode,linux&theme=dark" alt="Tech Stack" />
 </div>
 
 <br/>
