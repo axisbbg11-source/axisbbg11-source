@@ -1,95 +1,96 @@
 <div align="center">
+  <img src="./assets/hero-3d-particle.gif" alt="Bibek Borgohain — 3D Particle AI Builder" width="100%" />
+</div>
 
-
-
-<h1>Hi, I'm Bibek 👋</h1>
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=8A6FFF&center=true&vCenter=true&width=600&lines=Building+with+AI;Python+%7C+C+%7C+C%2B%2B+Developer;Turning+ideas+into+working+code;Always+shipping+something+new" alt="Typing SVG" />
-
-<p>
-  <img src="https://img.shields.io/badge/status-building_with_AI-8A6FFF?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/open_to-collab-0d1117?style=for-the-badge&labelColor=8A6FFF" />
-  <img src="https://img.shields.io/badge/based_in-India-f97316?style=for-the-badge&labelColor=0d1117" />
+<p align="center">
+  <sub>
+    <a href="mailto:bibekborgohain111@gmail.com">bibekborgohain111@gmail.com</a> &nbsp;·&nbsp;
+    India &nbsp;·&nbsp;
+    Open to AI &amp; Systems Collaborations
+  </sub>
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%"/>
+<br/>
 
+<div align="center">
+  <img src="./assets/architecture-strip.svg" alt="Core Focus Areas" width="100%" />
 </div>
 
 <br/>
 
-## 🧠 About Me
-
-I'm a developer who builds **around AI** — using it as a core part of how I design, prototype, and ship, not just as a buzzword. My foundation is **Python, C, and C++**, and I like turning rough ideas into real, working software fast.
-
-```python
-class Bibek:
-    def __init__(self):
-        self.stack = ["Python", "C", "C++"]
-        self.focus = "AI-driven builds"
-        self.status = "shipping"
-
-    def currently(self):
-        return "prototyping with AI, sharpening C/C++ fundamentals"
-```
-
-- 🔭 Currently building AI-assisted tools and applications
-- 🌱 Deepening my C/C++ fundamentals while shipping fast in Python
-- 🤝 Open to collaborating on AI-driven projects
-- ⚡ Fun fact: I'd rather prototype with AI than write boilerplate by hand
-
-<br/>
-
-## 🛠 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp&theme=dark" />
-</p>
-
-<br/>
-
-## 🚀 What I'm Building
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 🏋️ fitness-app
-AI-powered body posture tracker — real-time form correction using computer vision, no gym required.
-
-`Python` `OpenCV` `TensorFlow`
-
-</td>
-<td width="50%" valign="top">
-
-### 📡 tech-pulse
-A real-time tech news aggregator for developers who don't have time to check five different sites.
-
-`Python` `AI` `Automation`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 📊 GitHub Stats
+### Selected Work
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=axisbbg11-source&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=8A6FFF&icon_color=8A6FFF" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=axisbbg11-source&theme=tokyonight&hide_border=true&background=0d1117&ring=8A6FFF&fire=f97316" width="48%" />
-
+  <a href="https://github.com/axisbbg11-source/fitness-app">
+    <img src="./assets/card-fitness.svg" width="48%" alt="fitness-app" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/axisbbg11-source/tech-pulse">
+    <img src="./assets/card-techpulse.svg" width="48%" alt="tech-pulse" />
+  </a>
+  <br/>
+  <a href="https://github.com/axisbbg11-source/aiagentds">
+    <img src="./assets/card-aiagentds.svg" width="48%" alt="aiagentds" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/axisbbg11-source/zeropsbugfinder">
+    <img src="./assets/card-zerops.svg" width="48%" alt="zeropsbugfinder" />
+  </a>
 </div>
 
 <br/>
 
-## 📫 Contact
-
-<p align="center">
-  <a href="mailto:bibekborgohain111@gmail.com"><img src="https://img.shields.io/badge/Email-8A6FFF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+### Stack
 
 <div align="center">
-<sub>⭐ Thanks for stopping by — feel free to explore my repos below.</sub>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,tensorflow,opencv,dart,js,git,vscode,linux&theme=dark" alt="Tech Stack" />
+</div>
+
+<br/>
+
+### Contribution &amp; Activity
+
+<div align="center">
+  <img width="100%" src="./assets/analytics-charts.svg" alt="Weekly Output Bar Graph & Stack Donut Chart" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="100%" src="./assets/radar-metrics.svg" alt="Engineering Radar & Language Proficiency Bars" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=axisbbg11-source&bg_color=070709&color=A1A1AA&line=FAFAFA&point=FFFFFF&area=true&area_color=27272A&custom_title=Contribution%20Graph&hide_border=false&border_color=27272A" alt="Contribution Graph" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="164" src="https://github-readme-stats.vercel.app/api?username=axisbbg11-source&show_icons=true&bg_color=070709&border_color=27272A&title_color=FAFAFA&icon_color=D4D4D8&text_color=A1A1AA" alt="GitHub Stats" />
+  <img height="164" src="https://github-readme-streak-stats.herokuapp.com/?user=axisbbg11-source&background=070709&border=27272A&stroke=27272A&ring=FAFAFA&fire=FAFAFA&currStreakLabel=D4D4D8&sideLabels=A1A1AA&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=71717A" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axisbbg11-source&layout=compact&bg_color=070709&border_color=27272A&title_color=FAFAFA&text_color=A1A1AA" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/axisbbg11-source/axisbbg11-source/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/axisbbg11-source/axisbbg11-source/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/axisbbg11-source/axisbbg11-source/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/wave-footer.svg" alt="Footer" width="100%" />
 </div>
