@@ -111,13 +111,13 @@
         </rect>
       </g>
 
-      <!-- Bar 5: Dart / JavaScript -->
+      <!-- Bar 5: Git / Linux Tooling -->
       <g transform="translate(0, 190)">
-        <text x="0" y="0" class="val">Dart / JavaScript</text>
-        <text x="470" y="0" text-anchor="end" class="lbl">74%</text>
+        <text x="0" y="0" class="val">Git / Linux / Automation</text>
+        <text x="470" y="0" text-anchor="end" class="lbl">86%</text>
         <rect x="0" y="8" width="470" height="6" rx="3" fill="#18181B"/>
-        <rect x="0" y="8" width="348" height="6" rx="3" fill="#52525B">
-          <animate attributeName="width" values="332;350;332" dur="5.2s" begin="1.6s" repeatCount="indefinite"/>
+        <rect x="0" y="8" width="404" height="6" rx="3" fill="#52525B">
+          <animate attributeName="width" values="388;408;388" dur="5.2s" begin="1.6s" repeatCount="indefinite"/>
         </rect>
       </g>
     </g>

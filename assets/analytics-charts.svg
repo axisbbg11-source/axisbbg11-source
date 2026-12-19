@@ -102,14 +102,14 @@
         </circle>
         <!-- Track -->
         <circle cx="0" cy="0" r="50" stroke="#18181B" stroke-width="14"/>
-        <!-- Segment 1: Python & AI (45% -> 141 of 314) -->
-        <circle cx="0" cy="0" r="50" stroke="#FAFAFA" stroke-width="14" stroke-dasharray="141 314" stroke-dashoffset="0" transform="rotate(-90)"/>
-        <!-- Segment 2: C / C++ (25% -> 78.5 of 314) -->
-        <circle cx="0" cy="0" r="50" stroke="#A1A1AA" stroke-width="14" stroke-dasharray="78.5 314" stroke-dashoffset="-141" transform="rotate(-90)"/>
-        <!-- Segment 3: CV / ML (18% -> 56.5 of 314) -->
-        <circle cx="0" cy="0" r="50" stroke="#52525B" stroke-width="14" stroke-dasharray="56.5 314" stroke-dashoffset="-219.5" transform="rotate(-90)"/>
-        <!-- Segment 4: Dart / JS (12% -> 38 of 314) -->
-        <circle cx="0" cy="0" r="50" stroke="#27272A" stroke-width="14" stroke-dasharray="38 314" stroke-dashoffset="-276" transform="rotate(-90)"/>
+        <!-- Segment 1: Python & AI (48% -> 150.7 of 314) -->
+        <circle cx="0" cy="0" r="50" stroke="#FAFAFA" stroke-width="14" stroke-dasharray="150.7 314" stroke-dashoffset="0" transform="rotate(-90)"/>
+        <!-- Segment 2: C / C++ (26% -> 81.6 of 314) -->
+        <circle cx="0" cy="0" r="50" stroke="#A1A1AA" stroke-width="14" stroke-dasharray="81.6 314" stroke-dashoffset="-150.7" transform="rotate(-90)"/>
+        <!-- Segment 3: CV / ML (16% -> 50.2 of 314) -->
+        <circle cx="0" cy="0" r="50" stroke="#52525B" stroke-width="14" stroke-dasharray="50.2 314" stroke-dashoffset="-232.3" transform="rotate(-90)"/>
+        <!-- Segment 4: Automation & Linux (10% -> 31.4 of 314) -->
+        <circle cx="0" cy="0" r="50" stroke="#27272A" stroke-width="14" stroke-dasharray="31.4 314" stroke-dashoffset="-282.5" transform="rotate(-90)"/>
 
         <!-- Center Label -->
         <text x="0" y="-2" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="700" fill="#FAFAFA">100%</text>
@@ -120,19 +120,19 @@
       <g transform="translate(205, 76)">
         <rect x="0" y="0" width="10" height="10" rx="2" fill="#FAFAFA"/>
         <text x="18" y="9" class="val">Python &amp; AI Agents</text>
-        <text x="230" y="9" text-anchor="end" class="lbl">45%</text>
+        <text x="230" y="9" text-anchor="end" class="lbl">48%</text>
 
         <rect x="0" y="26" width="10" height="10" rx="2" fill="#A1A1AA"/>
         <text x="18" y="35" class="val">C / C++ Systems</text>
-        <text x="230" y="35" text-anchor="end" class="lbl">25%</text>
+        <text x="230" y="35" text-anchor="end" class="lbl">26%</text>
 
         <rect x="0" y="52" width="10" height="10" rx="2" fill="#52525B"/>
         <text x="18" y="61" class="val">Computer Vision &amp; ML</text>
-        <text x="230" y="61" text-anchor="end" class="lbl">18%</text>
+        <text x="230" y="61" text-anchor="end" class="lbl">16%</text>
 
         <rect x="0" y="78" width="10" height="10" rx="2" fill="#27272A" stroke="#52525B" stroke-width="0.8"/>
-        <text x="18" y="87" class="val">Dart &amp; JavaScript</text>
-        <text x="230" y="87" text-anchor="end" class="lbl">12%</text>
+        <text x="18" y="87" class="val">Automation &amp; Linux</text>
+        <text x="230" y="87" text-anchor="end" class="lbl">10%</text>
       </g>
     </g>
   </g>

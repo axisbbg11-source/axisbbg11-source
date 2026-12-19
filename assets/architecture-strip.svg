@@ -53,7 +53,7 @@
         <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
       </circle>
       <text x="0" y="38" class="t-hd">Systems &amp; Core Engineering</text>
-      <text x="0" y="60" class="t-sub">C · C++ · Python · Dart</text>
+      <text x="0" y="60" class="t-sub">C · C++ · Python · Linux</text>
     </g>
   </g>
   <rect x="1" y="1" width="1098" height="108" rx="12" stroke="#27272A" stroke-width="1.2"/>
