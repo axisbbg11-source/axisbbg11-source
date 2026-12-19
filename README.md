@@ -76,7 +76,7 @@
 <br/>
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axisbbg11-source&layout=compact&bg_color=070709&border_color=27272A&title_color=FAFAFA&text_color=A1A1AA" alt="Top Languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axisbbg11-source&layout=compact&hide=dart,html,javascript,plpgsql&bg_color=070709&border_color=27272A&title_color=FAFAFA&text_color=A1A1AA" alt="Top Languages" />
 </div>
 
 <br/>
