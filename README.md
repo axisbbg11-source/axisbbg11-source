@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-pixel-snow.gif" alt="Bibek Borgohain — Pixel-Grid AI Systems" width="100%" />
+  <img src="./assets/hero-pixel-snow.gif" alt="Bibek Borgohain — Welcome World" width="100%" />
 </div>
 
 <p align="center">
@@ -10,6 +10,10 @@
     India
   </sub>
 </p>
+
+<div align="center">
+  <img src="./assets/intro-pixel-snow.gif" alt="Python, C/C++, EDA, Learning ML + AI" width="100%" />
+</div>
 
 <br/>
 
