@@ -4,9 +4,10 @@
 
 <p align="center">
   <sub>
-    <a href="mailto:bibekborgohain111@gmail.com">bibekborgohain111@gmail.com</a> &nbsp;·&nbsp;
-    India &nbsp;·&nbsp;
-    Open to AI &amp; Systems Collaborations
+    <a href="mailto:bibekborgohain111@gmail.com">Email</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/bibek-borgohain-059a7839b/">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://x.com/Bibek_bg1">X (@Bibek_bg1)</a> &nbsp;·&nbsp;
+    India
   </sub>
 </p>
 
