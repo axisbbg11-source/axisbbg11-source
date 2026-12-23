@@ -11,10 +11,6 @@
   </sub>
 </p>
 
-<div align="center">
-  <img src="./assets/intro-pixel-snow.gif" alt="Python, C/C++, EDA, Learning ML + AI" width="100%" />
-</div>
-
 <br/>
 
 <div align="center">
